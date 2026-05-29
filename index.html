@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emojify - Visual Language Translator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">Emojify</span>
+            </div>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="hero-title">
+                Transform Text Into
+                <span class="gradient-text">Visual Emotions</span>
+            </h1>
+            <p class="hero-subtitle">AI-powered emoji translation that understands context and sentiment</p>
+        </section>
+
+        <!-- Input Section -->
+        <section class="card input-section">
+            <div class="card-header">
+                <div class="card-icon">📝</div>
+                <h2>Text Input</h2>
+            </div>
+            <div class="input-wrapper">                <textarea 
+                    id="input-text" 
+                    placeholder="Type something amazing... Try: 'I love coding and pizza!'"
+                    rows="4"
+                ></textarea>
+                <div class="input-actions">
+                    <button id="convert-btn" class="btn btn-primary">
+                        <span class="btn-icon">✨</span>
+                        <span>Emojify</span>
+                    </button>
+                    <button id="ai-toggle" class="btn btn-secondary">
+                        <span class="btn-icon">🤖</span>
+                        <span>AI Mode: OFF</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Output Section -->
+        <section class="card output-section">
+            <div class="card-header">
+                <div class="card-icon">🎨</div>
+                <h2>Visual Output</h2>
+                <button id="copy-btn" class="btn btn-ghost" disabled>
+                    <span class="btn-icon">📋</span>
+                    <span>Copy</span>
+                </button>
+            </div>
+            <div id="emoji-output" class="output-display">
+                <div class="placeholder">
+                    <span class="placeholder-icon">🎯</span>
+                    <p>Your emojified text will appear here</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dictionary Section -->
+        <section class="card dictionary-section">
+            <div class="card-header">
+                <div class="card-icon">📖</div>
+                <h2>Custom Dictionary</h2>
+            </div>
+            
+            <div class="dict-form">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="dict-word" 
+                        placeholder="Word or phrase"
+                        class="input-field"                    >
+                </div>
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="dict-emoji" 
+                        placeholder="Emoji"
+                        class="input-field"
+                    >
+                </div>
+                <button id="add-dict-btn" class="btn btn-primary btn-icon-only">
+                    <span>➕</span>
+                </button>
+            </div>
+
+            <div class="dict-list-container">
+                <ul id="dict-list" class="dict-list"></ul>
+            </div>
+            
+            <button id="reset-dict-btn" class="btn btn-ghost btn-small">
+                <span>🔄</span>
+                <span>Reset to Defaults</span>
+            </button>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Created by <span class="heart">🧑🏿‍💻</span> Noel.dev</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
